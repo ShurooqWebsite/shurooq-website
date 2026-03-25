@@ -1,0 +1,772 @@
+{
+  "main_destinationslist_title": {
+    "english": "Portfolio",
+    "arabic": "الوجهات"
+  },
+  "main_destinationslist_desc": {
+    "english": "'Shurooq' chooses the projects that help Sharjah grow in the best way possible, and it maintains the traditions of the Emirate at heart to seamlessly add to the cultural and architectural fabric of the Emirate.",
+    "arabic": "تركز 'شروق' على إطلاق مشروعات نوعية مختارة تتماشى مع توجهها نحو تعزيز التنمية الاقتصادية والاجتماعية في الشارقة بأفضل صورة ممكنة، وتحرص على الحفاظ على تقاليد الإمارة وتراثها الأصيل والارتقاء ببيئتها الثقافية وطابعها المعماري الخاص."
+  },
+  "main_scroll_points": {
+    "english": {
+      "0": "Shurooq",
+      "1": "Portfolio",
+      "2": "Why Sharjah",
+      "3": "News & Events"
+    },
+    "arabic": {
+      "0": "شروق",
+      "1": "محفظة المشروعات",
+      "2": "لماذا الشارقة",
+      "3": "الأخبار"
+    }
+  },
+  "main_scroll_down": {
+    "english": "scroll down",
+    "arabic": "إنتقل للأسفل"
+  },
+  "main_destinationslist_arrow": {
+    "english": "See Our Portfolio",
+    "arabic": "محفظة المشروعات"
+  },
+  "main_whysharjah_title": {
+    "english": "Why Sharjah",
+    "arabic": "لماذا الشارقة"
+  },
+  "main_whysharjah_whoarewe": {
+    "english": "Who are we",
+    "arabic": "من نحن"
+  },
+  "main_whysharjah_points": {
+    "english": [
+      {
+        "title": "Jobs",
+        "desc": "4,619 new jobs created in 2024"
+      },
+      {
+        "title": "136 Mn",
+        "desc": "Sharjah Airport (SHJ) 17.1 million passengers in 2024"
+      },
+      {
+        "title": "SMEs",
+        "desc": "Largest SME sector in the region 60,000+ of small businesses (SMEs) of the UAE are based in Sharjah (MOE) (2024)"
+      },
+      {
+        "title": "USD 220 Bn",
+        "desc": "USD 1.97 billion foreign investment (2024)"
+      }
+    ],
+    "arabic": [
+      {
+        "title": "وظائف",
+        "desc": "توفير  4,619فرصة عمل جديدة في العام 2024"
+      },
+      {
+        "title": "136 مليون",
+        "desc": "نسبة الحركة في مطار الشارقة الدولي 17.1 مليون مسافر في العام 2024"
+      },
+      {
+        "title": "الشركات الصغيرة والمتوسطة",
+        "desc": "أكبر قطاع للمشروعات الصغيرة والمتوسطة في المنطقة بما يتجاوز 60,000 من الشركات الصغيرة في الإمارات العربية المتحدة تقع مقارُّها في الشارقة (وزارة الاقتصاد) (2024)"
+      },
+      {
+        "title": "220 مليار دولار أمريكي",
+        "desc": "1.97 مليار دولار أمريكي إجمالي الاستثمارات الأجنبية في العام 2024"
+      }
+    ]
+  },
+  "main_awards_title": {
+    "english": "Awards & Recognition",
+    "arabic": "الجوائز والتقدير"
+  },
+  "awards": {
+    "english": "Awards",
+    "arabic": "الجوائز"
+  },
+  "main_awards_desc": {
+    "english": "Shurooq has received a number of awards in recognition of its distinguished projects and destinations.",
+    "arabic": "حصلت شروق على عدد من الجوائز تقديراً لمشاريعها ووجهاتها المتميزة."
+  },
+  "why_sharjah_desc": {
+    "english": "Over the years, Sharjah has grown into a centre for arts and culture as well as a leading industrial hub. The emirate takes a holistic and balanced approach to economic and social development by creating human-centric experiences in conjunction with the development of physical assets and infrastructure.",
+    "arabic": "شهدت الشارقة على مر السنين نمواً وتطوراً كبيرين لتصبح اليوم مركزاً مهماً للثقافة والفنون، ومركزاً صناعياً رائداً. وقد تبنت الإمارة نهجاً شمولياً متوازناً في المشروعات الاقتصادية والاجتماعية من خلال ابتكار تجارب تركز على رفاه الإنسان، إلى جانب تطوير المنشآت وتحسين البنية التحتية."
+  },
+  "sharjah_glance_title": {
+    "english": "Sharjah At A Glance",
+    "arabic": "الشارقة في لمحة"
+  },
+  "sharjah_glance_desc": {
+    "english": "Sharjah’s cultural scene has flourished under the patronage of His Highness Sheikh Dr. Sultan bin Muhammad Al Qasimi, Member of the Supreme Council, Ruler of Sharjah. In 1998 Sharjah was designated as UNESCO’s “Cultural Capital of the Arab World” and today it is home to nearly a quarter of all of the U.A.E.’s museums and to popular events such as the Sharjah Biennial and the Sharjah International Book Fair.",
+    "arabic": "حقق المشهد الثقافي ازدهاراً مشهوداً في الشارقة بفضل الرعاية والاهتمام المباشر من صاحب السمو الشيخ الدكتور سلطان بن محمد القاسمي، عضو المجلس الأعلى حاكم الشارقة. وفي العام 1998 تُوّجت الشارقة بلقب عاصمة الثقافة العربية، واليوم تفخر الإمارة باحتضانها نحو ربع مجموع المتاحف في الإمارات، وتستضيف أبرز الفعاليات الفنية؛ مثل 'بينالي الشارقة' و'معرض الشارقة الدولي للكتاب'."
+  },
+  "sharjah_glance_points": {
+    "english": [
+      "UNESCO World Book Capital City for the year 2019",
+      "Borders with all 6 emirates and Sultanate of Oman",
+      "Three deep water harbors / Seaports on Arabian Gulf and Arabian Gulf Khalid Port, Hamriya port & Khorfakkan port",
+      "Air Arabia is the region’s first and largest low cost airline",
+      "100% foreign ownership with exemption of custom duties and repatriation of capital and profits"
+    ],
+    "arabic": [
+      "عاصمة عالمية للكتاب 2019 (اليونسكو)",
+      "حدود مشتركة مع باقي إمارات الدولة الست وسلطنة عُمان",
+      "ثلاثة مرافئ/ موانئ مياه عميقة تقع على المحيط الهندي والخليج العربي ميناء خالد، وميناء الحمرية، وميناء خورفكان",
+      "العربية للطيران ، أول وأكبر شركة طيران اقتصادي في المنطقة",
+      "ملكية أجنبية بنسبة 100٪ مع إعفاء من الرسوم الجمركية وإعادة رأس المال والأرباح"
+    ]
+  },
+  "speak_representatives": {
+    "english": "Speak directly to one of our representatives",
+    "arabic": "تحدث مباشرة إلى أحد ممثلينا"
+  },
+  "getin_touch": {
+    "english": "Get in Touch",
+    "arabic": "ابقى على تواصل"
+  },
+  "why_sharjah_slider1_title": {
+    "english": "Shurooq",
+    "arabic": "شروق"
+  },
+  "why_sharjah_slider1_desc": {
+    "english": "The Sharjah Light Festival (SLF), a nine-day-long festival held in February of each year, brings to life 12 popular landmarks across the city with a breathtaking display of colours, lights and video installations. SLF features a highly talented, diverse group of international and local artists, experts in outdoor special events.",
+    "arabic": "مهرجان أضواء الشارقة (SLF) ، وهو مهرجان يستمر تسعة أيام يقام في فبراير من كل عام ، يجلب الحياة إلى 12 معلمًا شهيرًا في جميع أنحاء المدينة مع عرض مذهل للألوان والأضواء وتركيبات الفيديو. يتميز SLF بمجموعة متنوعة موهوبة للغاية من الفنانين الدوليين والمحليين ، والخبراء في الأحداث الخاصة في الهواء الطلق."
+  },
+  "about_us_slider_title": {
+    "english": {
+      "0": "Sharjah Investment",
+      "1": "and Development Authority"
+    },
+    "arabic": {
+      "0": "هيئة الشارقة",
+      "1": "للاستثمار والتطوير (شروق)"
+    }
+  },
+  "about_us_slider_desc": {
+    "english": "Shurooq is the driving force behind the transformation of Sharjah. Guided by our traditions and inspired by innovation, we are committed to enhancing Sharjah’s appeal as an investment, tourism, and business destination. An independent government entity, we facilitate partnerships and connect investors, corporations, and entrepreneurs with the right opportunities",
+    "arabic": "تعدّ هيئة الشارقة للاستثمار والتطوير (شروق) القوة المحركة لتحوّل الشارقة وتطوّرها، وتلتزم بتعزيز مكانة الشارقة كوجهة استثمارية وسياحية وتجارية، مسترشدةً بالتقاليد الأصيلة والقيم الاجتماعية السامية، ومعتمدة على امتلاكها المقومات الداعمة وأدوات الابتكار. وبصفتنا هيئة حكومية، فإننا نسهّل أعمال المستثمرين والشركات ورجال الأعمال، ونتشارك معهم، ونصلهم بالفرص المناسبة."
+  },
+  "about_us_learnmore": {
+    "english": "Learn More",
+    "arabic": "المزيد"
+  },
+  "about_us_strategy_title": {
+    "english": "Our Strategy",
+    "arabic": "استراتيجيتنا"
+  },
+  "about_us_strategy_desc": {
+    "english": "The Sharjah Investment and Development Authority (Shurooq) is committed to enhancing Sharjah’s appeal as a cultural investment capital. Shurooq connects investors, corporations, and entrepreneurs with the right opportunities. Moreover, the authority is dedicated to ensuring the continuous growth of Sharjah’s image and promoting forward strategic thinking in areas that encompass Profitability, Sustainability, People's Growth & Development, and Quality.",
+    "arabic": "تلتزم هيئة الشارقة للاستثمار والتطوير (شروق) بتعزيز جاذبية الشارقة ومكانتها كعاصمة للاستثمار في القطاعات الثقافية، وتعمل على مساعدة المستثمرين والشركات ورواد الأعمال عبر ربطهم بالفرص المناسبة للاستثمار في مختلف القطاعات. علاوةً على ذلك، تكرس الهيئة جهودها لضمان النمو المتواصل لصورة الشارقة وتعزيز التفكير الاستراتيجي المتقدم في مجالات الربحية والاستدامة وتطوير الطاقات البشرية والجودة'."
+  },
+  "about_us_match": {
+    "english": "Looks like a match?",
+    "arabic": " يبدو متطابق؟"
+  },
+  "about_us_business": {
+    "english": "Let’s go the business",
+    "arabic": "لنبدأ العمل"
+  },
+  "about_us_pillar_title": {
+    "english": "Our Strategic Pillars",
+    "arabic": "ركائزنا الاستراتيجية"
+  },
+  "about_us_pillar_points": {
+    "english": [
+      {
+        "title": "Profitability",
+        "desc": [
+          "To become financially self-sufficient by investing in the right projects/ services."         
+        ]
+      },
+      {
+        "title": "Sustainability",
+        "desc": [
+          "To become a leader in sustainable development, working towards aligning with local ESG standards to demonstrate our commitment to responsible business practices."         
+        ]
+      },
+      {
+        "title": "Quality in our DNA",
+        "desc": [
+          "To ensure we maintain the highest level  of quality in all our activities."          
+        ]
+      },
+      {
+        "title": "People Growth & Development",
+        "desc": [
+          "To focus on developing our employee’s skillset  while maintaining a strong, collaborative culture  and positive work environment."         
+        ]
+      }
+    ],
+    "arabic": [
+      {
+        "title": "الربحية",
+        "desc": [
+          "تحقيق الاكتفاء الذاتي مالياَ من خلال الاستثمار في المشروعات/ الخدمات المناسبة."          
+        ]
+      },
+      {
+        "title": "الاستدامة",
+        "desc": [
+          "أن نصبح شركة رائدة في التنمية المستدامة، وأن نعمل على ضمان المواءمة والتوافق مع المعايير المحلية البيئية والاجتماعية وحوكمة الشركات لتأكيد التزامنا بممارسات الأعمال المسؤولة."          
+        ]
+      },
+      {
+        "title": "الجودة وجوهرُ عملنا",
+        "desc": [
+          "ضمان الحفاظ على أعلى مستوى من الجودة في جميع أعمالنا وأنشطتنا."
+        ]
+      },
+      {
+        "title": "تقدُّم الأشخاص وتطورهم",
+        "desc": [
+          "التركيز على تطوير مهارات موظفينا، مع الحفاظ على ثقافة تعاونية راسخة وبيئة عمل إيجابية."
+        ]
+      }
+    ]
+  },
+  "about_us_points": {
+    "english": [
+     
+       {
+        "title": "Vision",
+        "points": [
+          "Transforming our people and economy, and inspiring blueprints for soulful progress and prosperity."
+        ]
+      },
+      
+      {
+        "title": "Philosophy",
+        "points": ["Our ability to envision, elevate, and orchestrate."]
+      },
+     
+      {
+        "title": "Principles",
+        "points": [
+          "We broadcast origin.",
+          "We deliberately disrupt.",
+          "We measure and collaborate.",
+          "We remove friction."
+        ]
+      }
+    ],
+    "arabic": [
+     {
+        "title": "الرؤية",
+        "points": ["النهوض بقدرات شعبنا، والارتقاء بمقدّراتنا الاقتصادية، وتعزيز خططنا المتطلعة إلى مزيد من التقدم والازدهار."]
+      },
+      {
+        "title": "الفلسفة",
+        "points": ["تعزيز قدرتنا على استشراف المستقبل والارتقاء بالأداء وبناء آليات تنسيق منظمة."]
+      },
+     
+      {
+        "title": "مبادئ  ",
+        "points": [
+          "نرسّخُ الأصالة ونصون التراث.",
+          "نتعمّد خلق التحديات تحفيزاً للابتكار.",
+          "نقيسُ الأداء تطويراً للإنجاز.",
+          "نُرسي ممارسات تشاركية خلاقة."
+        ]
+      }
+    ]
+  },
+  "leadership_name" :{
+    "english": "Her Highness Sheikha Bodour bint Sultan Al Qasimi",
+    "arabic": "سمو الشيخة بدور بنت سلطان القاسمي"
+  },
+  "leadership_title" :{
+    "english": "A Global Leader for a Sustainable and Innovative Future",
+    "arabic": "رائدةٌ عالمية لمستقبل مستدام ومبتكر"
+  },
+  "leadership_desc": {
+    "english": {
+      "0": "Guided by a deep-rooted belief in the power of heritage to inspire future progress, Her Highness Sheikha Bodour bint Sultan Al Qasimi has become a globally recognized leader in business, culture, and innovation. Her profound impact on shaping sustainable economic growth in Sharjah was recognized by Forbes Middle East, which named her one of the 20 most influential Arab Women in Government.",
+      "1": "As Chairperson of the Sharjah Investment and Development Authority (Shurooq), she has actively driven the emirate’s transformation into a leading destination for sustainable tourism and investment. Under her leadership, Shurooq has delivered more than AED 7 billion in strategic projects, generating over 5,000 new jobs and positioning Sharjah as a model of growth rooted in sustainability and cultural authenticity.",
+      "2": "Her Highness also champions innovation and entrepreneurship as cornerstones of Sharjah’s knowledge economy. At the Sharjah Research Technology and Innovation Park (SPARK), she has built a dynamic hub where academia, industry, and government collaborate to pioneer advances in sustainability, healthcare, mobility, and advanced manufacturing through flagship initiatives such as the Sharjah Open Innovation Lab (SoiLAB) and the Sharjah Advanced Industry Accelerator (SAIA). As Chairperson of the Sharjah Entrepreneurship Centre (Sheraa), she has cultivated one of the region’s most vibrant startup ecosystems, supporting more than 180 ventures, a significant number of which are women-led, with mentorship and access to capital.",
+      "3" : "Through Invest in Sharjah, the emirate’s international investment promotion arm, Her Highness has expanded Sharjah’s global reach and appeal. Her efforts have attracted nearly AED 100 billion in foreign investment, forging global partnerships across advanced industries, agri-tech, and healthcare, and positioning Sharjah as a desirable hub for international investors and sustainable growth.",
+      "4" : "Across all her roles, Sheikha Bodour leads with a philosophy of inclusivity and people-centric vision. Whether creating opportunities for women entrepreneurs, advancing sustainability, or fostering cultural dialogue, her leadership continues to support Sharjah’s growth as a global model of purposeful, future-ready development."
+    },
+    "arabic": {
+      "0": "انطلاقاً من إيمانها العميق بقوة التراث وتأثيره القوي في إلهام التقدم نحو المستقبل، رسخت سمو الشيخة بدور بنت سلطان القاسمي مكانتها ضمن أبرز الشخصيات الريادية عالمياً في مجالات الأعمال، والثقافة، والابتكار. وقد أشادت مجلة \"فوربس الشرق الأوسط\" بتأثيرها العميق ودورها الفاعل في تشكيل النمو الاقتصادي المستدام في إمارة الشارقة، وأدرجتها ضمن قائمة أقوى 20 سيدة عربية وأكثرهن تأثيراً في القطاع الحكومي.",
+      "1":"وبصفتها رئيسة هيئة الشارقة للاستثمار والتطوير (شروق)، قادت سموها باهتمام بالغ ونشاط كبير عملية تحوّل الإمارة إلى وجهة رائدة للسياحة والاستثمار المستدامين، ونفذت \"شروق\" تحت قيادتها مشروعاتٍ استراتيجيةً تزيد قيمتها الإجمالية عن سبعة مليارات درهم إماراتي وفرت ما يزيد على 5000 فرصة عمل جديدة وجعلت الشارقة نموذجاً يُحتذى للنمو القائم على الاستدامة مع التمسك بأصالة التقاليد والثقافة المحلية في آنٍ معاً.",
+      "2":"وتدعم سموها الابتكار وريادة الأعمال باعتبارهما حجر الزاوية في اقتصاد المعرفة بالشارقة؛ فأنشأت من أجل ذلك \"مجمع الشارقة للبحوث والتكنولوجيا والابتكار\" الذي تتعاون فيه الأوساط الأكاديمية والصناعية والحكومية لريادة التقدّم في مجالات الاستدامة، والرعاية الصحية، والتنقل، والتصنيع المتقدم، وذلك من خلال مبادرات رائدة مثل \"مختبر الشارقة المفتوح للابتكار\" و\"مسرّع الشارقة للصناعات المتقدمة\". وبصفتها رئيسة مركز الشارقة لريادة الأعمال (شراع)، عملت سمو الشيخة بدور على تنمية أحد أكثر النظم البيئية حيوية للشركات الناشئة في المنطقة، إذ دعمت أكثر من 180 مشروعاً؛ عدد كبير منها تقوده نساء، من خلال توفير التوجيه والإرشاد وتسهيل الوصول إلى التمويل.",
+      "3":"وعبر مكتب \"استثمر في الشارقة\"؛ الذراع الرسمي للإمارة لترويج الاستثمارات الأجنبية وجذبها إلى الإمارة، وسعت سموها من نطاق وجاذبية الشارقة على الصعيد العالمي. وأثمرت جهودها في جذب نحو 100 مليار درهم إماراتي من الاستثمارات الأجنبية، وهو ما نتج عنه إقامة شراكات عالمية في مختلف الصناعات المتقدمة والتكنولوجيا الزراعية والرعاية الصحية، ووضع الشارقة في مكانة متقدمة باعتبارها مركزاً جاذباً للمستثمرين الدوليين والنمو المستدام.",
+      "4":"وتعتمدُ سمو الشيخة بدور في جميع الأدوار التي تتولاها فلسفةً شموليةً ورؤيةً تركز على الإنسان، سواءً كان ذلك من خلال إتاحة الفرص للنساء الرائدات في مجال الأعمال، أو تعزيز الاستدامة، أو تشجيع الحوار الثقافي. وبفضل قيادتها المتميّزة، يتواصل دعم نمو الشارقة بصفتها نموذجاً عالمياً للتنمية الهادفة والمستقبل الواعي."
+    }
+  },
+  "sustainability_title": {
+    "english": "Sustainability at Shurooq",
+    "arabic": "الاستدامة في \"شروق\""
+  },
+  "sustainability_commitment": {
+    "english": "Our Commitment",
+    "arabic": "التزامُنا"
+  },
+  "sustainability_desc": {
+    "english": "Shurooq's commitment to sustainability is a harmonious blend of global aspirations, local values, national alignment, and materiality insights. Shurooq's sustainability pillars, intricately woven with key themes and aligned investments, create a robust framework that reflects the essence of the Emirate.",
+    "arabic": "يجسّد التزام \"شروق\" بالاستدامة مزيجاً متناغماً من التطلعات العالمية والقيم المحلية والتوافق الوطني والرؤى الجوهرية. وتُشكّل ركائز الاستدامة في \"شروق\"، المترابطة بدقة مع محاور رئيسة واستثمارات متناسقة، إطاراً متيناً يعكس جوهر الإمارة."  
+  },
+  "sustainability_pillar_title": {
+    "english": "Our Sustainability Pillars",
+    "arabic": "ركائز الاستدامة في \"شروق\""
+  },
+  "sustainability_pillar_points": {
+    "english": [
+      {
+        "title": "Preserved Environment",
+        "desc": [
+          "Advancing green buildings, renewable energy, water conservation, and biodiversity."         
+        ]
+      },
+      {
+        "title": "Social Wellbeing",
+        "desc": [
+          "Supporting communities, diversity, and inclusion."
+        ]
+      },
+      {
+        "title": "Excellent Governance",
+        "desc": [
+          "Promoting transparency, responsibility, and ethical practices."
+        ]
+      },
+      {
+        "title": "Diversified Economy",
+        "desc": [
+          "Investing in innovation and sustainable tourism."
+        ]
+      }
+    ],
+    "arabic": [
+      {
+        "title": "حماية البيئة",
+        "desc": [
+          "تعزيز المباني الخضراء، والطاقة المتجددة، والحفاظ على المياه، والتنوع البيولوجي."
+        ]
+      },
+      {
+        "title": "الرفاه الاجتماعي",
+        "desc": [
+          "دعم المجتمعات والتنوع والاندماج."
+        ]
+      },
+      {
+        "title": "الحوكمة الرشيدة",
+        "desc": [
+          "تعزيز الشفافية والمسؤولية والممارسات الأخلاقية."
+        ]
+      },
+      {
+        "title": "الاستدامة المالية",
+        "desc": [
+          "الاستثمار في الابتكار والسياحة المستدامة."
+        ]
+      }
+    ]
+  },
+  "sustainability_report_text": {
+    "english": "Reports & Resources",
+    "arabic": "التقارير والمصادر"
+  },
+  "sustainability_report_download": {
+    "english": "Download the Sustainability Report 2024 (PDF)",
+    "arabic": "حمّل تقرير الاستدامة 2024"
+  },
+  "portfolio_title": {
+    "english": "Destinations",
+    "arabic": "الوجهات"
+  },
+  "portfolio_desc": {
+    "english": "'Shurooq' chooses the projects that help Sharjah grow in the best way possible, and it maintains the traditions of the Emirate at heart to seamlessly add to the cultural and architectural fabric of the Emirate.",
+    "arabic": "'تركز \"\n\t\tشروق \" على إطلاق مشروعات نوعية مختارة تتماشى مع توجهها نحو تعزيز التنمية الاقتصادية والاجتماعية في الشارقة بأفضل صورة ممكنة، وتحرص على الحفاظ على تقاليد الإمارة وتراثها الأصيل والارتقاء ببيئتها الثقافية وطابعها المعماري الخاص."
+  },
+  "page_tags": {
+    "english": [
+      { "title": "All", "active": false },
+      { "title": "Family", "active": false },
+      { "title": "Hospitality", "active": false },
+      { "title": "Arts and Culture", "active": false },
+      { "title": "Eco Tourism", "active": false },
+      { "title": "Real Estate", "active": false },
+      { "title": "Future Projects", "active": false }
+    ],
+    "arabic": [
+      { "title": "الكل", "active": false },
+      { "title": "الوجهات العائلية", "active": false },
+      { "title": "الضيافة", "active": false },
+      { "title": "الفنون والثقافة", "active": false },
+      { "title": "السياحة البيئية", "active": false },
+      { "title": "المشروعات العقارية", "active": false },
+      { "title": "المشروعات المستقبلية", "active": false }
+    ]
+  },
+  "page_bottom_content": {
+    "english": "Sharjah Investment Opportunities and Development Authority (Shurooq) is committed to the future of Sharjah. We balance generating return on investments with our genuine commitment to develop projects that benefit citizens, residents and visitors alike",
+    "arabic": "هيئة الشارقة للفرص الاستثمارية والتطوير (شروق) ملتزمة بمستقبل الشارقة. نحن نوازن بين تحقيق عائد على الاستثمارات والتزامنا الحقيقي بتطوير المشاريع التي تعود بالنفع على المواطنين والمقيمين والزوار على حدٍ سواء."
+  },
+  "gallery_title": {
+    "english": "Gallery",
+    "arabic": "معرض الصور"
+  },
+  "news_title": {
+    "english": "Latest News",
+    "arabic": " الأخبار"
+  },
+  "news_tags": {
+    "english": [
+      { "title": "All", "active": true },
+      { "title": "Corporate", "active": false },
+      { "title": "Developments", "active": false },
+      { "title": "Event", "active": false },
+      { "title": "Investment Opportunities", "active": false }
+    ],
+    "arabic": [
+      { "title": "الكل", "active": true },
+      { "title": "مؤسسة", "active": false },
+      { "title": "تطوير", "active": false },
+      { "title": "فعاليات", "active": false },
+      { "title": "فرص الاستثمار", "active": false }
+    ]
+  },
+  "whistle_title": {
+    "english": "Whistleblowing Channel",
+    "arabic": "Whistleblowing Channel"
+  },
+  "whistle_desc1": {
+    "english": "A Whistleblowing Reporting System has been established as a confidential and secure channel of communication for all Shurooq employees, its subsidiaries, and other concerned stakeholders, including customers and suppliers. This channel is designed to receive reports made in good faith regarding any possible violations of the rules of professional conduct and any violations related to occupational fraud.",
+    "arabic": "A Whistleblowing Reporting System has been established as a confidential and secure channel of communication for all Shurooq employees, its subsidiaries, and other concerned stakeholders, including customers and suppliers. This channel is designed to receive reports made in good faith regarding any possible violations of the rules of professional conduct and any violations related to occupational fraud."
+  },
+  "whistle_desc2": {
+    "english": "Shurooq guarantees a high level of confidentiality in preserving the identity of the whistleblower and ensuring that all information received regarding these reports is handled with strict confidentiality. Therefore, we encourage your cooperation by providing as many in-depth details as possible regarding the case under investigation.",
+    "arabic": "Shurooq guarantees a high level of confidentiality in preserving the identity of the whistleblower and ensuring that all information received regarding these reports is handled with strict confidentiality. Therefore, we encourage your cooperation by providing as many in-depth details as possible regarding the case under investigation."
+  },
+  "whistle_details": {
+    "english": "Whistleblowe'r Details",
+    "arabic": "Whistleblowe'r Details"
+  },
+  "your_message": {
+    "english": "Your Message",
+    "arabic": "Your Message"
+  },
+  "contact_us_title": {
+    "english": "Contact Us",
+    "arabic": "اتصل بنا"
+  },
+  "contact_us_phone_title": {
+    "english": "Phone",
+    "arabic": "للتواصل"
+  },
+  "email": {
+    "english": "info@shurooq.gov.ae",
+    "arabic": "info@shurooq.gov.ae"
+  },
+  "whatsapp": {
+    "english": "+971565475050",
+    "arabic": "971565475050+"
+  },
+  "contact_us_phone_number": {
+    "english": "+971 6 556 0777",
+    "arabic": "97165560777+"
+  },
+  "contact_us_workinghours_title": {
+    "english": "Working Hours",
+    "arabic": "أوقات العمل"
+  },
+  "contact_us_workinghours_desc": {
+    "english": "Monday - Thursday",
+    "arabic": "الإثنين – الخميس"
+  },
+  "contact_us_workinghours": {
+    "english": "8:00 a.m. - 5:00 p.m.",
+    "arabic": "8:00  صباحاً – 5:00 مساءً"
+  },
+  "contact_us_ofcaddress_title": {
+    "english": "Corporate Office Address",
+    "arabic": "مقر الشركة"
+  },
+  "contact_us_ofcaddress_desc": {
+    "english": "Sharjah Investment and Development Authority (Shurooq)",
+    "arabic": "هيئة الشارقة للاستثمار والتطوير (شروق)"
+  },
+  "contact_us_ofcaddress_desc_poaddress": {
+    "english": "P.O. Box 867, Sharjah United Arab Emirates",
+    "arabic": "ص.ب. 867، الشارقة الإمارات العربية المتحدة"
+  },
+  "contact_us_viewmap": {
+    "english": "View map",
+    "arabic": "إعرض الخريطة"
+  },
+  "contact_us_getintouch": {
+    "english": "",
+    "arabic": ""
+  },
+  "contact_us_speakdirectly": {
+    "english": "Speak directly to our representatives",
+    "arabic": "تحدث مباشرة مع أحد ممثلينا"
+  },
+  "contact_us_companydetails": {
+    "english": "Company Details",
+    "arabic": "بيانات الشركة"
+  },
+  "contact_us_personaldetails": {
+    "english": "Personal Details",
+    "arabic": "البيانات الشخصية"
+  },
+  "contact_us_reasoncontact": {
+    "english": "Reason for contact",
+    "arabic": "سبب الاتصال"
+  },
+  "contact_us_firstname": {
+    "english": "First Name *",
+    "arabic": "الاسم الأول*"
+  },
+  "contact_us_lastname": {
+    "english": "Last Name *",
+    "arabic": "اسم العائلة*"
+  },
+  "contact_us_email": {
+    "english": "E-mail *",
+    "arabic": "البريد الالكتروني*"
+  },
+  "contact_us_phone": {
+    "english": "Phone (INC. Country Code) *",
+    "arabic": "رمز الدولة + رقم الهاتف*"
+  },
+  "contact_us_choosegender": {
+    "english": "Choose Gender",
+    "arabic": "اختر الجنس"
+  },
+  "contact_us_gender": {
+    "english": {
+      "0": "Mr.",
+      "1": "Mrs."
+    },
+    "arabic": {
+      "0": "السيد",
+      "1": "السيدة"
+    }
+  },
+  "contact_us_method": {
+    "english": {
+      "0": "Phone",
+      "1": "Email"
+    },
+    "arabic": {
+      "0": "الهاتف",
+      "1": "البريد الالكتروني"
+    }
+  },
+  "contact_us_time": {
+    "english": {
+      "0": "Morning",
+      "1": "Afternoon",
+      "2": "Evening"
+    },
+    "arabic": {
+      "0": "صباحاً",
+      "1": "بعد الظهر",
+      "2": "مساءً"
+    }
+  },
+  "contact_us_methodofcontact": {
+    "english": "Preferred Method of Contact",
+    "arabic": "الطريقة المفضلة للاتصال بك"
+  },
+  "contact_us_timetocontact": {
+    "english": "Best Time To Contact You",
+    "arabic": "أفضل وقت للاتصال بك"
+  },
+  "contact_us_company": {
+    "english": "Company *",
+    "arabic": "الشركة*"
+  },
+  "contact_us_industry": {
+    "english": "Industry *",
+    "arabic": "النشاط*"
+  },
+  "contact_us_country": {
+    "english": "Country *",
+    "arabic": "بلد الإقامة*"
+  },
+  "contact_us_position": {
+    "english": "Your Position *",
+    "arabic": "المسمى الوظيفي*"
+  },
+  "contact_us_interest": {
+    "english": "Area Of Interest *",
+    "arabic": "مجال الاهتمام*"
+  },
+  "contact_us_investment": {
+    "english": "Type Of Investment *",
+    "arabic": "Type Of Investment *"
+  },
+  "contact_us_message": {
+    "english": "Message *",
+    "arabic": "رسالة قصيرة*"
+  },
+  "contact_us_sendmessage": {
+    "english": "Send Message",
+    "arabic": "أرسل رسالة"
+  },
+  "contact_us_support": {
+    "english": "Support / Representative Number",
+    "arabic": "رقم الممثل"
+  },
+  "contact_us_social": {
+    "english": "We are social",
+    "arabic": "نحن اجتماعيون"
+  },
+
+  "recent_news": {
+    "english": "Recent News",
+    "arabic": "آخر الأخبار"
+  },
+
+  "read_more": {
+    "english": "Read More",
+    "arabic": "اقرأ أكثر"
+  },
+  "terms_privacy": {
+    "english": {
+      "0": "Terms",
+      "1": "Privacy Policy"
+    },
+    "arabic": {
+      "0": "شروط",
+      "1": "سياسة الخصوصية"
+    }
+  },
+  "portfolio": {
+    "english": {
+      "title": "Portfolio",
+      "desc": "'Shurooq' chooses the projects that help Sharjah grow in the best way possible, and it maintains the traditions of the Emirate at heart to seamlessly add to the cultural and architectural fabric of the Emirate."
+    },
+    "arabic": {
+      "title": "محفظة المشروعات",
+      "desc": "تركز 'شروق' على إطلاق مشروعات نوعية مختارة تتماشى مع توجهها نحو تعزيز التنمية الاقتصادية والاجتماعية في الشارقة بأفضل صورة ممكنة، وتحرص على الحفاظ على تقاليد الإمارة وتراثها الأصيل والارتقاء ببيئتها الثقافية وطابعها المعماري الخاص."
+    }
+  },
+  "investments": {
+    "english": {
+      "title": "Investment Opportunities",
+      "desc": "Developing Sharjah’s business potential, cultural heritage and natural beauty for today and generations to come."
+    },
+    "arabic": {
+      "title": "Investment Opportunities",
+      "desc": "Developing Sharjah’s business potential, cultural heritage and natural beauty for today and generations to come."
+    }
+  },
+  "initiatives": {
+    "english": {
+      "title": "Initiatives",
+      "desc": "Shurooq’s portfolio of projects reflects its mission to enhance long-term investment prospects offered by Sharjah to businesses, SMEs and startups across a wide range of sectors. Furthering this goal, the authority has establishing various initiatives that focuses on building those relationships with the businesses and community sectors in the Emirate."
+    },
+    "arabic": {
+      "title": "المبادرات",
+      "desc": "تعكس محفظة 'شروق' من المشروعات مهمتها في تعزيز آفاق الاستثمار طويلة الأجل التي تقدمها الشارقة للشركات والمشروعات الصغيرة والمتوسطة والشركات الناشئة عبر مجموعة واسعة من القطاعات. ولتحقيق هذا الهدف، أطلقت الهيئة مبادرات متنوعة تركز على بناء وترسيخ العلاقات مع قطاعات الأعمال والقطاعات المجتمعية في الإمارة."
+    }
+  },
+  "retails": {
+    "english": {
+      "title": "Retail F&B",
+      "desc": "Developing Sharjah's business potential, cultural heritage and natural beauty for today and generations to come."
+    },
+    "arabic": {
+      "title": "Retail F&B",
+      "desc": "Developing Sharjah's business potential, cultural heritage and natural beauty for today and generations to come."
+    }
+  },
+  "join_ventures": {
+    "english": {
+      "title": "Join Ventures",
+      "desc": "Through each of its focus sectors, Shurooq takes the responsibility of driving investments and creating new partnerships that effectively boost Sharjah’s economy and FDI growth, working closely in partnership with numerous state and federal entities contributing Sharjah and UAE’s economic standing and development."
+    },
+    "arabic": {
+      "title": "المشروعات المشتركة",
+      "desc": "تتولى 'شروق' عبر القطاعات التي تركز عليها مسؤولية قيادة الاستثمارات وبناء شراكات جديدة تعمل بكفاءة عالية على تعزيز ودعم البنية الاقتصادية لإمارة الشارقة وزيادة استقطابها للاستثمارات الأجنبية المباشرة، وتتعاون بصورة مباشرة مع العديد من الهيئات الحكومية والاتحادية التي تنشطُ في مجال الاقتصاد والتنمية في إمارة الشارقة ودولة الإمارات العربية المتحدة عموماً."
+    }
+  },
+  "footer_source": {
+    "english": " ",
+    "arabic": " "
+  },
+  "footer_signup": {
+    "english": "Join our mailing list",
+    "arabic": "انضموا إلى قائمة مراسلاتنا الإلكترونية"
+  },
+  "footer_mail_placeholder": {
+    "english": "Your e-mail *",
+    "arabic": "بريدك الالكتروني*"
+  },
+  "footer_subscribe": {
+    "english": "Submit",
+    "arabic": "بريدك الالكتروني"
+  },
+  "footer_subscribe_msg": {
+    "english": "Thank You For Subscribing!",
+    "arabic": "Thank You For Subscribing!"
+  },
+  "footer_menu": {
+    "english": "Menu",
+    "arabic": "القائمة"
+  },
+  "footer_rights": {
+    "english": "Sharjah Investment and Development Authority (Shurooq) ©2026 All rights reserved. Government of Sharjah",
+    "arabic": "هيئة الشارقة للاستثمار والتطوير (شروق) © 2026 جميع الحقوق محفوظة. حكومة الشارقة"
+  },
+
+  "not_found_search": {
+    "english": "Sorry, no items found for your search criteria",
+    "arabic": "عذراً، لم يفلح البحث بالعثور على أي نتائج!"
+  },
+
+  "footer_menus": {
+    "english": {
+      "0": "Why sharjah",
+      "1": "Shurooq",
+
+      "2": "Portfolio",
+
+      "3": "Initiatives",
+
+      "4": "News",
+
+      "5": "Contact"
+    },
+    "arabic": {
+      "0": "لماذا الشارقة",
+      "1": "شروق",
+      "2": "محفظة المشروعات",
+      "3": "المبادرات",
+      "4": "الأخبار",
+      "5": "اتصل بنا"
+    }
+  },
+  "no_items_found": {
+    "english": "Sorry, no items found for your search criteria",
+    "arabic": "عذراً، لم يفلح البحث بالعثور على أي نتائج!"
+  },
+  "area_of_interest": {
+    "english": [
+      ".....",
+      "Investment Opportunity",
+      "Media Inquiry",
+      "Suggestions",
+      "Complaints"
+    ],
+    "arabic": [
+      ".....",
+      "الاستثمار",
+      "الاستفسارات الإعلامية",
+      "اقتراحات",
+      "شكاوي"
+    ]
+  },
+  "main_newslist_arrow": {
+    "english": "See More",
+    "arabic": "تعرف إلى المزيد"
+  },
+  "search_min_char": {
+    "english": "Search term should be more than 3 Characters",
+    "arabic": "Search term should be more than 3 Characters"
+  }
+}
